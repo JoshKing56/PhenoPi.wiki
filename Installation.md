@@ -6,7 +6,7 @@ The following are dependencies for this project:
 * pyyaml
 * wtf-flask
 * wtforms
-* 
+* RPi.GPIO
 
 ## Setting up the pi
 ### Enable camera
